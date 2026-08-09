@@ -40,7 +40,7 @@ function App(){
       }),})
 
       if (!res.ok) {
-      throw new Error("failed to post data");}
+      throw new Error("failed to post new data");}
        const data = await res.json();
        uerr("");
        
@@ -78,7 +78,7 @@ function App(){
       }),
   })
 
-  if(!res.ok){throw new  Error("failed to patch data")}
+  if(!res.ok){throw new  Error("failed to edit data")}
   uerr("");
 
   uname(previousStudents =>
